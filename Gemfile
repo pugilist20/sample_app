@@ -48,7 +48,7 @@ group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
   gem "brakeman", require: false
   gem "rubocop-rails-omakase", require: false
-  gem "byebug", "~> 11.0"
+  gem "byebug", "~> 12.0"
   gem "web-console", "~> 4.2"
   gem "spring", "~> 4.1"
 end
